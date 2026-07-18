@@ -1,0 +1,13 @@
+# simulation outputs
+sim/*.vvp
+sim/*.vcd
+sim/*.log
+sim/*.txt
+sim/vectors/
+
+# firmware build products
+fw/build/
+
+# python
+__pycache__/
+*.pyc
